@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./../bs/bt/css/bootstrap.css">
+    <link rel="stylesheet" href="/fontawesome/fontawesome-free-6.7.2-web/css/all.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+
+</head>
+<style>
+    .bg.dark
+    {
+        background:linear-gradient(45deg,rgb(75, 240, 75),rgb(241, 114, 136))!important;
+    }
+     img{
+        width:100% !important;
+        height:220px!important;
+    }
+</style>
+<body>
+    <nav class="navbar navbar-dark bg-dark text-white">
+        <div class="container-fluid">
+            <h3>🛒Jcart</h3>
+              <div>
+                    <input class="form-control me-2" type="Search" type="text" placeholder="Search Here" id="search-box"/>
+                 
+            </div>
+            <div>
+                <button class="btn btn-light" id="audio-btn">Audio🔉</button>
+                <button class="btn btn-light" id="gaming-btn">Gaming🎮</button>
+                <button class="btn btn-light" id="home-btn">Home🏠</button>
+            </div>
+        </div>
+    </nav> 
+     <section class="container-fluid mt-3">
+        <div class="row" id="data-ele"></div>
+    </section>
+<footer style="margin-bottom:500px;"></footer>
+
+    <!--card section-->
+<script src="./cart.js"></script>
+</body>
+</html>
